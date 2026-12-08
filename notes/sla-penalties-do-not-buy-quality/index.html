@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Notes from the bridge · Michael Elkær Meisner</title>
-<meta name="description" content="An article in the series Notes from the bridge.">
+<title>SLA Penalties Do Not Buy Quality · Michael Elkær Meisner</title>
+<meta name="description" content="The dashboard is green. Every service level agreement (SLA) is met. And the business is still frustrated.">
 <link rel="canonical" href="https://elkaermeisner.com/notes/sla-penalties-do-not-buy-quality/">
-<meta property="og:title" content="Notes from the bridge · Michael Elkær Meisner">
-<meta property="og:description" content="An article in the series Notes from the bridge.">
+<meta property="og:title" content="SLA Penalties Do Not Buy Quality · Michael Elkær Meisner">
+<meta property="og:description" content="The dashboard is green. Every service level agreement (SLA) is met. And the business is still frustrated.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://elkaermeisner.com/notes/sla-penalties-do-not-buy-quality/">
 <meta property="og:image" content="https://elkaermeisner.com/assets/og-notes.png">
@@ -18,7 +18,28 @@
 <link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="stylesheet" href="../../assets/site.css?v=20261128a">
-<meta name="robots" content="noindex" id="note-robots">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "SLA Penalties Do Not Buy Quality",
+  "datePublished": "2026-12-08T08:00:00+01:00",
+  "inLanguage": "en",
+  "url": "https://elkaermeisner.com/notes/sla-penalties-do-not-buy-quality/",
+  "mainEntityOfPage": "https://elkaermeisner.com/notes/sla-penalties-do-not-buy-quality/",
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Notes from the bridge",
+    "url": "https://elkaermeisner.com/notes/"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://elkaermeisner.com/#person",
+    "name": "Michael Elkær Meisner",
+    "url": "https://elkaermeisner.com/"
+  }
+}
+</script>
 <!-- Privacy-friendly analytics by Plausible -->
 <script async src="https://plausible.io/js/pa-M3YlUIsw4hSc9hp3vxf2L.js"></script>
 <script>
@@ -43,15 +64,49 @@
 </header>
 
 <main id="main" class="wrap section section-last">
-  <article class="prose note" id="note" data-at="2026-12-08T06:55:00Z">
-    <p class="eyebrow">Notes from the bridge</p>
-    <h1>This note is not out yet.</h1>
-    <p>It is published on Tuesday 8 December 2026 at 08:00 Copenhagen time. If that time has passed and you still see this message, reload the page with JavaScript turned on.</p>
-    <p class="note-nav"><a href="../">See the notes that are out</a></p>
+  <article class="prose note">
+    <p class="eyebrow">Notes from the bridge · No. 9</p>
+    <h1>SLA Penalties Do Not Buy Quality</h1>
+    <p class="note-meta"><time datetime="2026-12-08">8 December 2026</time> · Michael Elkær Meisner</p>
+    <p>The dashboard is green. Every service level agreement (SLA) is met. And the business is still frustrated.</p>
+<p>If that sounds familiar, you are not alone. It is one of the most common gaps in IT services: the supplier delivers exactly what the contract measures, and the customer still does not get what it needs.</p>
+<p>Penalties do not close that gap. They often widen it.</p>
+<h2>What penalties actually do</h2>
+<p>Penalties are meant to protect the customer. In practice they teach the supplier to manage the measurement, not the service.</p>
+<p>If the penalty is on resolution time, tickets get closed quickly and reopened later. If it is on availability, planned downtime is defined generously. Nobody is cheating. People simply optimise for what is measured and what costs money.</p>
+<p>And the amounts are usually small compared to the damage a poor service does to the business. A penalty rarely compensates the customer. It mostly creates arguments about whether it applies.</p>
+<h2>Measure what the business feels</h2>
+<p>The first step is to connect the measurement to what users experience. That is why I care about service catalogues that link business services to the technical services and supplier layers below them. When you know which technical components support a business process, you can measure the service the business actually uses, not just the parts.</p>
+<p>A server can be available while the business process it supports is broken. Measure the process.</p>
+<h2>Fewer measures, better conversations</h2>
+<p>Most SLA appendices contain far too many metrics. Nobody can steer on fifty numbers. Pick the handful that matter most to the business, and use the rest as information, not as triggers for penalties.</p>
+<p>Then use the numbers to start conversations, not to end them. A missed target should lead to the question “what happened and what do we change?”, not “how much do you owe us?”</p>
+<h2>Incentives work both ways</h2>
+<p>If you want a supplier to improve, make improvement worth something. Shared targets, improvement plans with clear owners, and recognition when things get better. In some contracts that can include bonus mechanisms. In all contracts it includes how the customer behaves when the supplier does well.</p>
+<p>When I established an application management service with customer boards, the value was not in the metrics. It was in the regular conversation about what mattered most, so the teams could focus on it.</p>
+<h2>Keep the penalty, but know its job</h2>
+<p>This is not an argument against penalties. They have a place, as a backstop for serious and repeated failure. But a backstop is not a steering tool. If penalties are your main way of managing quality, you have already lost the conversation that matters.</p>
+<h2>Three questions for your SLA review</h2>
+<ol>
+<li>Which three measures would the business recognise as “good service”?</li>
+<li>When did a missed target last lead to a real improvement, not just a credit note?</li>
+<li>What does the supplier gain from getting better, beyond avoiding a penalty?</li>
+</ol>
+<p>When did your dashboard last show green while the business was unhappy?</p>
+<p><em>This article was developed in collaboration with Claude (Anthropic). The experiences, perspectives and insights are mine; Claude helped me structure and articulate them.</em></p>
+    <div class="author">
+      <img src="../../assets/michael-round-216.jpg" width="72" height="72" alt="" loading="lazy">
+      <div>
+        <p class="author-name">Michael Elkær Meisner</p>
+        <p>Executive advisor and author of <a href="../../doctrine/">The Agent Doctrine</a>. I work where organisations depend on their IT suppliers. <a href="../../#about">More about me</a></p>
+      </div>
+    </div>
+    <div class="note-foot">
+      <p>Notes from the bridge is a series of articles on suppliers, contracts, governance and AI, published every Tuesday and Thursday. The series also runs on LinkedIn, and comments are welcome on <a href="https://www.linkedin.com/pulse/sla-penalties-do-buy-quality-michael-elk%C3%A6r-meisner-lgmoe/">this article on LinkedIn</a>.</p>
+      <p class="note-nav"><a href="../">All notes</a> <a href="../portfolio-management-starts-with-saying-no/">Previous: Portfolio Management Starts With Saying No</a></p>
+    </div>
   </article>
 </main>
-<script type="application/json" id="note-data">{"t": "U0xBIFBlbmFsdGllcyBEbyBOb3QgQnV5IFF1YWxpdHkgwrcgTWljaGFlbCBFbGvDpnIgTWVpc25lcg==", "d": "VGhlIGRhc2hib2FyZCBpcyBncmVlbi4gRXZlcnkgc2VydmljZSBsZXZlbCBhZ3JlZW1lbnQgKFNMQSkgaXMgbWV0LiBBbmQgdGhlIGJ1c2luZXNzIGlzIHN0aWxsIGZydXN0cmF0ZWQu", "h": "PHAgY2xhc3M9ImV5ZWJyb3ciPk5vdGVzIGZyb20gdGhlIGJyaWRnZSDCtyBOby4gOTwvcD4KICAgIDxoMT5TTEEgUGVuYWx0aWVzIERvIE5vdCBCdXkgUXVhbGl0eTwvaDE+CiAgICA8cCBjbGFzcz0ibm90ZS1tZXRhIj48dGltZSBkYXRldGltZT0iMjAyNi0xMi0wOCI+OCBEZWNlbWJlciAyMDI2PC90aW1lPiDCtyBNaWNoYWVsIEVsa8OmciBNZWlzbmVyPC9wPgogICAgPHA+VGhlIGRhc2hib2FyZCBpcyBncmVlbi4gRXZlcnkgc2VydmljZSBsZXZlbCBhZ3JlZW1lbnQgKFNMQSkgaXMgbWV0LiBBbmQgdGhlIGJ1c2luZXNzIGlzIHN0aWxsIGZydXN0cmF0ZWQuPC9wPgo8cD5JZiB0aGF0IHNvdW5kcyBmYW1pbGlhciwgeW91IGFyZSBub3QgYWxvbmUuIEl0IGlzIG9uZSBvZiB0aGUgbW9zdCBjb21tb24gZ2FwcyBpbiBJVCBzZXJ2aWNlczogdGhlIHN1cHBsaWVyIGRlbGl2ZXJzIGV4YWN0bHkgd2hhdCB0aGUgY29udHJhY3QgbWVhc3VyZXMsIGFuZCB0aGUgY3VzdG9tZXIgc3RpbGwgZG9lcyBub3QgZ2V0IHdoYXQgaXQgbmVlZHMuPC9wPgo8cD5QZW5hbHRpZXMgZG8gbm90IGNsb3NlIHRoYXQgZ2FwLiBUaGV5IG9mdGVuIHdpZGVuIGl0LjwvcD4KPGgyPldoYXQgcGVuYWx0aWVzIGFjdHVhbGx5IGRvPC9oMj4KPHA+UGVuYWx0aWVzIGFyZSBtZWFudCB0byBwcm90ZWN0IHRoZSBjdXN0b21lci4gSW4gcHJhY3RpY2UgdGhleSB0ZWFjaCB0aGUgc3VwcGxpZXIgdG8gbWFuYWdlIHRoZSBtZWFzdXJlbWVudCwgbm90IHRoZSBzZXJ2aWNlLjwvcD4KPHA+SWYgdGhlIHBlbmFsdHkgaXMgb24gcmVzb2x1dGlvbiB0aW1lLCB0aWNrZXRzIGdldCBjbG9zZWQgcXVpY2tseSBhbmQgcmVvcGVuZWQgbGF0ZXIuIElmIGl0IGlzIG9uIGF2YWlsYWJpbGl0eSwgcGxhbm5lZCBkb3dudGltZSBpcyBkZWZpbmVkIGdlbmVyb3VzbHkuIE5vYm9keSBpcyBjaGVhdGluZy4gUGVvcGxlIHNpbXBseSBvcHRpbWlzZSBmb3Igd2hhdCBpcyBtZWFzdXJlZCBhbmQgd2hhdCBjb3N0cyBtb25leS48L3A+CjxwPkFuZCB0aGUgYW1vdW50cyBhcmUgdXN1YWxseSBzbWFsbCBjb21wYXJlZCB0byB0aGUgZGFtYWdlIGEgcG9vciBzZXJ2aWNlIGRvZXMgdG8gdGhlIGJ1c2luZXNzLiBBIHBlbmFsdHkgcmFyZWx5IGNvbXBlbnNhdGVzIHRoZSBjdXN0b21lci4gSXQgbW9zdGx5IGNyZWF0ZXMgYXJndW1lbnRzIGFib3V0IHdoZXRoZXIgaXQgYXBwbGllcy48L3A+CjxoMj5NZWFzdXJlIHdoYXQgdGhlIGJ1c2luZXNzIGZlZWxzPC9oMj4KPHA+VGhlIGZpcnN0IHN0ZXAgaXMgdG8gY29ubmVjdCB0aGUgbWVhc3VyZW1lbnQgdG8gd2hhdCB1c2VycyBleHBlcmllbmNlLiBUaGF0IGlzIHdoeSBJIGNhcmUgYWJvdXQgc2VydmljZSBjYXRhbG9ndWVzIHRoYXQgbGluayBidXNpbmVzcyBzZXJ2aWNlcyB0byB0aGUgdGVjaG5pY2FsIHNlcnZpY2VzIGFuZCBzdXBwbGllciBsYXllcnMgYmVsb3cgdGhlbS4gV2hlbiB5b3Uga25vdyB3aGljaCB0ZWNobmljYWwgY29tcG9uZW50cyBzdXBwb3J0IGEgYnVzaW5lc3MgcHJvY2VzcywgeW91IGNhbiBtZWFzdXJlIHRoZSBzZXJ2aWNlIHRoZSBidXNpbmVzcyBhY3R1YWxseSB1c2VzLCBub3QganVzdCB0aGUgcGFydHMuPC9wPgo8cD5BIHNlcnZlciBjYW4gYmUgYXZhaWxhYmxlIHdoaWxlIHRoZSBidXNpbmVzcyBwcm9jZXNzIGl0IHN1cHBvcnRzIGlzIGJyb2tlbi4gTWVhc3VyZSB0aGUgcHJvY2Vzcy48L3A+CjxoMj5GZXdlciBtZWFzdXJlcywgYmV0dGVyIGNvbnZlcnNhdGlvbnM8L2gyPgo8cD5Nb3N0IFNMQSBhcHBlbmRpY2VzIGNvbnRhaW4gZmFyIHRvbyBtYW55IG1ldHJpY3MuIE5vYm9keSBjYW4gc3RlZXIgb24gZmlmdHkgbnVtYmVycy4gUGljayB0aGUgaGFuZGZ1bCB0aGF0IG1hdHRlciBtb3N0IHRvIHRoZSBidXNpbmVzcywgYW5kIHVzZSB0aGUgcmVzdCBhcyBpbmZvcm1hdGlvbiwgbm90IGFzIHRyaWdnZXJzIGZvciBwZW5hbHRpZXMuPC9wPgo8cD5UaGVuIHVzZSB0aGUgbnVtYmVycyB0byBzdGFydCBjb252ZXJzYXRpb25zLCBub3QgdG8gZW5kIHRoZW0uIEEgbWlzc2VkIHRhcmdldCBzaG91bGQgbGVhZCB0byB0aGUgcXVlc3Rpb24g4oCcd2hhdCBoYXBwZW5lZCBhbmQgd2hhdCBkbyB3ZSBjaGFuZ2U/4oCdLCBub3Qg4oCcaG93IG11Y2ggZG8geW91IG93ZSB1cz/igJ08L3A+CjxoMj5JbmNlbnRpdmVzIHdvcmsgYm90aCB3YXlzPC9oMj4KPHA+SWYgeW91IHdhbnQgYSBzdXBwbGllciB0byBpbXByb3ZlLCBtYWtlIGltcHJvdmVtZW50IHdvcnRoIHNvbWV0aGluZy4gU2hhcmVkIHRhcmdldHMsIGltcHJvdmVtZW50IHBsYW5zIHdpdGggY2xlYXIgb3duZXJzLCBhbmQgcmVjb2duaXRpb24gd2hlbiB0aGluZ3MgZ2V0IGJldHRlci4gSW4gc29tZSBjb250cmFjdHMgdGhhdCBjYW4gaW5jbHVkZSBib251cyBtZWNoYW5pc21zLiBJbiBhbGwgY29udHJhY3RzIGl0IGluY2x1ZGVzIGhvdyB0aGUgY3VzdG9tZXIgYmVoYXZlcyB3aGVuIHRoZSBzdXBwbGllciBkb2VzIHdlbGwuPC9wPgo8cD5XaGVuIEkgZXN0YWJsaXNoZWQgYW4gYXBwbGljYXRpb24gbWFuYWdlbWVudCBzZXJ2aWNlIHdpdGggY3VzdG9tZXIgYm9hcmRzLCB0aGUgdmFsdWUgd2FzIG5vdCBpbiB0aGUgbWV0cmljcy4gSXQgd2FzIGluIHRoZSByZWd1bGFyIGNvbnZlcnNhdGlvbiBhYm91dCB3aGF0IG1hdHRlcmVkIG1vc3QsIHNvIHRoZSB0ZWFtcyBjb3VsZCBmb2N1cyBvbiBpdC48L3A+CjxoMj5LZWVwIHRoZSBwZW5hbHR5LCBidXQga25vdyBpdHMgam9iPC9oMj4KPHA+VGhpcyBpcyBub3QgYW4gYXJndW1lbnQgYWdhaW5zdCBwZW5hbHRpZXMuIFRoZXkgaGF2ZSBhIHBsYWNlLCBhcyBhIGJhY2tzdG9wIGZvciBzZXJpb3VzIGFuZCByZXBlYXRlZCBmYWlsdXJlLiBCdXQgYSBiYWNrc3RvcCBpcyBub3QgYSBzdGVlcmluZyB0b29sLiBJZiBwZW5hbHRpZXMgYXJlIHlvdXIgbWFpbiB3YXkgb2YgbWFuYWdpbmcgcXVhbGl0eSwgeW91IGhhdmUgYWxyZWFkeSBsb3N0IHRoZSBjb252ZXJzYXRpb24gdGhhdCBtYXR0ZXJzLjwvcD4KPGgyPlRocmVlIHF1ZXN0aW9ucyBmb3IgeW91ciBTTEEgcmV2aWV3PC9oMj4KPG9sPgo8bGk+V2hpY2ggdGhyZWUgbWVhc3VyZXMgd291bGQgdGhlIGJ1c2luZXNzIHJlY29nbmlzZSBhcyDigJxnb29kIHNlcnZpY2XigJ0/PC9saT4KPGxpPldoZW4gZGlkIGEgbWlzc2VkIHRhcmdldCBsYXN0IGxlYWQgdG8gYSByZWFsIGltcHJvdmVtZW50LCBub3QganVzdCBhIGNyZWRpdCBub3RlPzwvbGk+CjxsaT5XaGF0IGRvZXMgdGhlIHN1cHBsaWVyIGdhaW4gZnJvbSBnZXR0aW5nIGJldHRlciwgYmV5b25kIGF2b2lkaW5nIGEgcGVuYWx0eT88L2xpPgo8L29sPgo8cD5XaGVuIGRpZCB5b3VyIGRhc2hib2FyZCBsYXN0IHNob3cgZ3JlZW4gd2hpbGUgdGhlIGJ1c2luZXNzIHdhcyB1bmhhcHB5PzwvcD4KPHA+PGVtPlRoaXMgYXJ0aWNsZSB3YXMgZGV2ZWxvcGVkIGluIGNvbGxhYm9yYXRpb24gd2l0aCBDbGF1ZGUgKEFudGhyb3BpYykuIFRoZSBleHBlcmllbmNlcywgcGVyc3BlY3RpdmVzIGFuZCBpbnNpZ2h0cyBhcmUgbWluZTsgQ2xhdWRlIGhlbHBlZCBtZSBzdHJ1Y3R1cmUgYW5kIGFydGljdWxhdGUgdGhlbS48L2VtPjwvcD4KICAgIDxkaXYgY2xhc3M9ImF1dGhvciI+CiAgICAgIDxpbWcgc3JjPSIuLi8uLi9hc3NldHMvbWljaGFlbC1yb3VuZC0yMTYuanBnIiB3aWR0aD0iNzIiIGhlaWdodD0iNzIiIGFsdD0iIiBsb2FkaW5nPSJsYXp5Ij4KICAgICAgPGRpdj4KICAgICAgICA8cCBjbGFzcz0iYXV0aG9yLW5hbWUiPk1pY2hhZWwgRWxrw6ZyIE1laXNuZXI8L3A+CiAgICAgICAgPHA+RXhlY3V0aXZlIGFkdmlzb3IgYW5kIGF1dGhvciBvZiA8YSBocmVmPSIuLi8uLi9kb2N0cmluZS8iPlRoZSBBZ2VudCBEb2N0cmluZTwvYT4uIEkgd29yayB3aGVyZSBvcmdhbmlzYXRpb25zIGRlcGVuZCBvbiB0aGVpciBJVCBzdXBwbGllcnMuIDxhIGhyZWY9Ii4uLy4uLyNhYm91dCI+TW9yZSBhYm91dCBtZTwvYT48L3A+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJub3RlLWZvb3QiPgogICAgICA8cD5Ob3RlcyBmcm9tIHRoZSBicmlkZ2UgaXMgYSBzZXJpZXMgb2YgYXJ0aWNsZXMgb24gc3VwcGxpZXJzLCBjb250cmFjdHMsIGdvdmVybmFuY2UgYW5kIEFJLCBwdWJsaXNoZWQgZXZlcnkgVHVlc2RheSBhbmQgVGh1cnNkYXkuIFRoZSBzZXJpZXMgYWxzbyBydW5zIG9uIExpbmtlZEluLCBhbmQgY29tbWVudHMgYXJlIHdlbGNvbWUgb24gPGEgaHJlZj0iaHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL21tZWlzL3JlY2VudC1hY3Rpdml0eS9hcnRpY2xlcy8iPkxpbmtlZEluPC9hPi48L3A+CiAgICAgIDxwIGNsYXNzPSJub3RlLW5hdiI+PGEgaHJlZj0iLi4vIj5BbGwgbm90ZXM8L2E+IDxhIGhyZWY9Ii4uL3BvcnRmb2xpby1tYW5hZ2VtZW50LXN0YXJ0cy13aXRoLXNheWluZy1uby8iPlByZXZpb3VzOiBQb3J0Zm9saW8gTWFuYWdlbWVudCBTdGFydHMgV2l0aCBTYXlpbmcgTm88L2E+PC9wPgogICAgPC9kaXY+"}</script>
-<script src="../../assets/notes.js"></script>
 
 <footer class="site-footer">
   <div class="wrap">
